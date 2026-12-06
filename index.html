@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صحتي | SEHATI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#" data-page="home">
+      <span class="brand-icon">♥</span>
+      <span>صحتي <small>SEHATI</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <nav id="mainNav">
+      <button class="nav-link active" data-page="home">الرئيسية</button>
+      <button class="nav-link" data-page="exercises">التمارين</button>
+      <button class="nav-link" data-page="food">الغذاء الصحي</button>
+      <button class="nav-link" data-page="media">صور وفيديوهات</button>
+      <button class="nav-link" data-page="about">من أنا؟</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page active" id="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">خطوة صغيرة نحو حياة أفضل</span>
+          <h1>صحتك تبدأ <span>من هنا!</span></h1>
+          <p>اكتشف طرقاً بسيطة لتعتني بصحتك، وتعرّف على التمارين المناسبة والغذاء المتوازن بطريقة ممتعة وسهلة.</p>
+          <button class="primary-btn" data-page="exercises">ابدأ رحلتك الصحية <span>←</span></button>
+        </div>
+        <div class="hero-art" aria-label="رسم توضيحي للصحة">
+          <div class="sun"></div><div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+          <div class="art-emoji">🥑</div><div class="art-fruit">🍊</div><div class="art-leaf">🌿</div>
+          <div class="art-caption">اختر صحتك كل يوم</div>
+        </div>
+      </div>
+
+      <section class="choose-section">
+        <div class="section-heading">
+          <span class="eyebrow">اكتشف أقسامنا</span>
+          <h2>كيف تحب أن تبدأ؟</h2>
+          <p>اختر القسم الذي تريد استكشافه</p>
+        </div>
+        <div class="choice-grid">
+          <article class="choice-card exercise-card">
+            <div class="choice-icon">🏃</div><h3>التمارين المناسبة</h3>
+            <p>تعرّف على أنشطة وحركات بسيطة تساعدك على البقاء نشيطاً.</p>
+            <button class="text-btn" data-page="exercises">اكتشف التمارين <span>←</span></button>
+          </article>
+          <article class="choice-card food-card">
+            <div class="choice-icon">🥗</div><h3>الأكل الصحي</h3>
+            <p>اكتشف أفكاراً لوجبات متنوعة ومتوازنة خلال يومك.</p>
+            <button class="text-btn" data-page="food">اكتشف الغذاء <span>←</span></button>
+          </article>
+        </div>
+      </section>
+      <div class="quote-strip">💚 اهتم بصحتك اليوم، لتعيش بنشاط كل يوم.</div>
+    </section>
+
+    <section class="page inner-page" id="exercises">
+      <div class="page-heading">
+        <span class="eyebrow">كن نشيطاً كل يوم</span><h1>التمارين المناسبة</h1>
+        <p>الحركة اليومية تساعد على النشاط والتركيز. اختر نشاطاً تستمتع به وابدأ بالتدريج.</p>
+      </div>
+      <div class="info-banner green-banner">🌱 تذكّر: ابدأ بهدوء، وخذ استراحة عند الحاجة، واختر النشاط الذي يناسب قدراتك.</div>
+      <div class="content-grid">
+        <article class="info-card"><div class="card-emoji">🚶</div><h3>المشي</h3><p>نشاط بسيط يمكنك ممارسته في مكان آمن، مع العائلة أو الأصدقاء.</p><span class="tag">نشاط يومي</span></article>
+        <article class="info-card"><div class="card-emoji">🧘</div><h3>تمارين التمدد</h3><p>حركات لطيفة تساعد على تحريك الجسم والاستعداد للنشاط.</p><span class="tag">حركة خفيفة</span></article>
+        <article class="info-card"><div class="card-emoji">🚴</div><h3>ركوب الدراجة</h3><p>نشاط ممتع في مكان مخصص وآمن، مع ارتداء معدات الحماية المناسبة.</p><span class="tag">نشاط ممتع</span></article>
+        <article class="info-card"><div class="card-emoji">⚽</div><h3>الألعاب الجماعية</h3><p>مثل كرة القدم أو كرة السلة، فهي تجمع بين الحركة والتعاون.</p><span class="tag">مع الأصدقاء</span></article>
+      </div>
+      <button class="back-btn" data-page="home">← العودة للرئيسية</button>
+    </section>
+
+    <section class="page inner-page" id="food">
+      <div class="page-heading">
+        <span class="eyebrow">غذاء متوازن وحياة نشيطة</span><h1>الأكل الصحي</h1>
+        <p>التنوع في الطعام يساعد جسمك على الحصول على العناصر الغذائية التي يحتاجها للنمو والنشاط.</p>
+      </div>
+      <div class="info-banner blue-banner">🥑 لا يوجد طعام واحد يصنع الصحة وحده؛ المهم هو التنوع والتوازن والاستمتاع بالطعام.</div>
+      <div class="content-grid">
+        <article class="info-card"><div class="card-emoji">🍳</div><h3>فطور متنوع</h3><p>جرّب البيض أو اللبنة مع الخبز، وأضف الخضار أو الفاكهة.</p><span class="tag blue-tag">وجبة الفطور</span></article>
+        <article class="info-card"><div class="card-emoji">🥙</div><h3>غداء متوازن</h3><p>اجمع بين مصدر للبروتين، والحبوب أو النشويات، والخضار.</p><span class="tag blue-tag">وجبة الغداء</span></article>
+        <article class="info-card"><div class="card-emoji">🍎</div><h3>وجبات خفيفة</h3><p>الفواكه أو اللبن أو المكسرات خيار متنوع بين الوجبات.</p><span class="tag blue-tag">وجبة خفيفة</span></article>
+        <article class="info-card"><div class="card-emoji">💧</div><h3>شرب الماء</h3><p>احرص على شرب الماء بانتظام، خاصة عند الحركة وفي الأجواء الحارة.</p><span class="tag blue-tag">عادة يومية</span></article>
+      </div>
+      <button class="back-btn" data-page="home">← العودة للرئيسية</button>
+    </section>
+
+    <section class="page inner-page" id="media">
+      <div class="page-heading">
+        <span class="eyebrow">تعلّم بالمشاهدة</span><h1>صور وفيديوهات توعوية</h1>
+        <p>مجموعة مرئية تساعدك على فهم أهمية الحركة والغذاء المتوازن.</p>
+      </div>
+      <h2 class="subheading">معرض الصور</h2>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85" alt="شخص يمارس التمارين الرياضية">
+          <figcaption>النشاط البدني والحركة</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85" alt="طبق من الخضروات الطازجة">
+          <figcaption>الخضروات والغذاء المتنوع</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="https://images.unsplash.com/photo-1546109720-5f4b7f4b5e5b?auto=format&fit=crop&w=900&q=85" alt="زجاجة ماء">
+          <figcaption>الماء والترطيب</figcaption>
+        </figure>
+      </div>
+
+      <h2 class="subheading">فيديوهات تعليمية</h2>
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/2L2lnxIcNmo" title="فيديو عن النشاط البدني" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <h3>أهمية النشاط البدني</h3><p>شاهد وتعرّف على دور الحركة في دعم الصحة والنشاط.</p>
+        </article>
+        <article class="video-card">
+          <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/JBWIYh55oFQ" title="فيديو عن الغذاء الصحي" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <h3>أساسيات الغذاء الصحي</h3><p>تعرّف على أهمية التنوع واختيار الأطعمة المختلفة.</p>
+        </article>
+      </div>
+      <p class="media-note">ملاحظة: تحتاج مشاهدة الفيديوهات إلى اتصال بالإنترنت، وقد تختلف إمكانية تشغيلها حسب توفرها على YouTube.</p>
+      <button class="back-btn" data-page="home">← العودة للرئيسية</button>
+    </section>
+
+    <section class="page inner-page" id="about">
+      <div class="page-heading">
+        <span class="eyebrow">بطاقة تعريف الطالب</span><h1>من أنا؟</h1>
+        <p>تعرفوا عليّ وعلى فكرة مشروعي المدرسي.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-avatar">👨‍🎓</div>
+        <div>
+          <span class="tag">طالب في الصف العاشر</span>
+          <h2>سليمان عبيدات</h2>
+          <p>مرحباً! أنا الطالب سليمان عبيدات، من الصف العاشر. أنشأت موقع <strong>صحتي SEHATI</strong> كمشروع توعوي يهدف إلى نشر المعلومات الأساسية عن الصحة، وتشجيع الطلاب على الاهتمام بالنشاط البدني والغذاء المتوازن.</p>
+          <p>أؤمن أن العادات الصحية تبدأ بخطوات بسيطة، مثل الحركة اليومية، وتناول أطعمة متنوعة، وشرب الماء. أتمنى أن يكون هذا الموقع مفيداً وسهل الاستخدام للجميع.</p>
+        </div>
+      </div>
+
+      <h2 class="subheading">معلومات عني</h2>
+      <div class="table-wrap">
+        <table class="about-table">
+          <thead><tr><th>المعلومة</th><th>التفاصيل</th></tr></thead>
+          <tbody>
+            <tr><td>الاسم</td><td>سليمان عبيدات</td></tr>
+            <tr><td>الصف</td><td>العاشر</td></tr>
+            <tr><td>اسم المشروع</td><td>صحتي | SEHATI</td></tr>
+            <tr><td>موضوع المشروع</td><td>التوعية بالصحة والغذاء المتوازن والنشاط البدني</td></tr>
+            <tr><td>هدف الموقع</td><td>تقديم معلومات صحية مبسطة ومفيدة للطلاب</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="info-banner green-banner">شكراً لزيارتكم موقعي، وأتمنى لكم دوام الصحة والنشاط 💚</div>
+      <button class="back-btn" data-page="home">← العودة للرئيسية</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">♥ صحتي | SEHATI</div>
+    <p>معلومات مبسطة تساعدك على بناء عادات صحية ومتوازنة.</p>
+    <small>إعداد الطالب سليمان عبيدات – الصف العاشر | © 2026 SEHATI</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
